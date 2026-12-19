@@ -309,6 +309,36 @@
       }
       .buy svg { width: 1.05rem; height: 1.05rem; flex: 0 0 auto; }
 
+      /* ---------- 폰 폭 (360~430px) ---------- */
+      @media (max-width: 30rem) {
+        html, body { max-width: 100%; overflow-x: clip; }
+        .wrap { padding: 1.75rem 1rem 1.5rem; }
+
+        .cat-btn { gap: 0.7rem; padding: 0.8rem; }
+        .cat-thumb { width: 3.25rem; height: 3.25rem; border-radius: 0.75rem; }
+        .cat-name { font-size: 1.05rem; overflow-wrap: anywhere; }
+        .cat-sub { font-size: 0.82rem; overflow-wrap: anywhere; }
+        .cat-count { padding: 0.25rem 0.5rem; font-size: 0.75rem; }
+        .chev { width: 1.1rem; height: 1.1rem; }
+
+        .panel-head { flex-wrap: wrap; gap: 0.25rem 0.75rem; }
+        .panel-note { white-space: normal; }
+
+        .card { padding: 0.9rem; }
+        .card-top { gap: 0.65rem; }
+        .rank { width: 1.5rem; height: 1.5rem; font-size: 0.85rem; }
+        .card-img { width: 5rem; height: 5rem; border-radius: 0.75rem; }
+        .card-name { font-size: 0.98rem; overflow-wrap: anywhere; }
+        .price {
+          font-size: 1.15rem;
+          white-space: nowrap;
+        }
+        .price small { font-size: 0.8rem; }
+
+        .pc { min-width: 0; }
+        .pc li { overflow-wrap: anywhere; }
+      }
+
       /* ---------- 하단 고지 ---------- */
       footer {
         margin-top: 2.25rem;
